@@ -33,6 +33,6 @@ export default defineConfig({
     },
   },
   optimizeDeps: {
-    include: ['three', '@react-three/fiber', '@react-three/drei', 'zustand', '@dimforge/rapier-3d-compat'],
+    include: ['three', '@react-three/fiber', '@react-three/drei', 'zustand'],
   },
 })
